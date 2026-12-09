@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.hojicha39/html-markdown-pdf-invoice-mcp",
+  "title": "HTML & Markdown to Print-Ready PDF, Invoice & Report MCP",
+  "description": "Deterministic HTML/Markdown/Invoice/Report to print-ready PDF & Page-1 preview JPEG generator.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/hojicha39/html-markdown-pdf-invoice-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://hojicha39.github.io/html-markdown-pdf-invoice-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://alpery-mcp-gateway.hojicha39.workers.dev/mcp/pdf-generator"
+    }
+  ]
+}
